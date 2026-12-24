@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WitchBrew — Hizmet Şartları | Terms of Service</title>
+  <meta name="description" content="WitchBrew mobil oyunu (com.rixa.witchbrew) Türkçe Hizmet Şartları ve İngilizce Terms of Service." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --bg: #130a1e;
+      --bg-card: #1d112c;
+      --bg-highlight: #27173b;
+      --border: #3d2659;
+      --gold: #ebb95e;
+      --gold-soft: #f5d799;
+      --text: #f3edf8;
+      --text-muted: #c2b3d4;
+      --emerald: #4fd18b;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at top, #231238 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 20px 72px;
+    }
+
+    header {
+      text-align: center;
+      padding: 28px 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--bg);
+      background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      color: var(--gold-soft);
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px 24px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .meta-bar strong { color: var(--text); }
+
+    .lang-nav {
+      position: sticky;
+      top: 12px;
+      z-index: 20;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+      padding: 10px;
+      background: rgba(29, 17, 44, 0.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--bg-highlight);
+      color: var(--text);
+      padding: 9px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn:hover,
+    .lang-btn.active {
+      border-color: var(--gold);
+      background: rgba(235, 185, 94, 0.16);
+      color: var(--gold-soft);
+    }
+
+    section.policy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      margin-bottom: 32px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--emerald);
+      background: rgba(79, 209, 139, 0.12);
+      border: 1px solid rgba(79, 209, 139, 0.3);
+      padding: 3px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: 24px;
+      color: var(--gold-soft);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    h3 {
+      margin: 24px 0 10px;
+      font-size: 18px;
+      color: var(--gold);
+    }
+
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+
+    .info-box {
+      background: var(--bg-highlight);
+      border-left: 4px solid var(--gold);
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
+
+    a {
+      color: var(--gold-soft);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover { color: var(--gold); }
+
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.92em;
+      color: var(--gold-soft);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+      padding-top: 12px;
+    }
+
+    .hidden-lang { display: none; }
+
+    @media (max-width: 600px) {
+      section.policy-card { padding: 22px 18px; }
+      h1 { font-size: 23px; }
+      h2 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">WitchBrew · Hizmet Şartları / Terms of Service</span>
+      <h1>Hizmet Şartları ve Kullanım Koşulları<br />Terms of Service</h1>
+      <p class="subtitle">Uygulama / Application: <strong>WitchBrew</strong> (<code>com.rixa.witchbrew</code>)</p>
+      <div class="meta-bar">
+        <span><strong>Geliştirici / Developer:</strong> Mustafa Civan Bartan (Rixa)</span>
+        <span><strong>İletişim / Contact:</strong> <a href="mailto:rixa18net@gmail.com">rixa18net@gmail.com</a></span>
+        <span><strong>Son Güncelleme / Last Updated:</strong> 24 Aralık 2026 / Dec 24, 2026</span>
+      </div>
+    </header>
+
+    <nav class="lang-nav" aria-label="Dil Seçimi / Language Selection">
+      <button type="button" class="lang-btn active" data-filter="both" onclick="setLang('both')">Tümü / Both (TR + EN)</button>
+      <button type="button" class="lang-btn" data-filter="tr" onclick="setLang('tr')">🇹🇷 Türkçe (Hizmet Şartları)</button>
+      <button type="button" class="lang-btn" data-filter="en" onclick="setLang('en')">🇬🇧 English (Terms of Service)</button>
+      <a class="lang-btn" href="https://rixa18net-bot.github.io/">🔒 Gizlilik &amp; KVKK / Privacy</a>
+    </nav>
+
+    <!-- ==================== TÜRKÇE BÖLÜM ==================== -->
+    <section id="tr" class="policy-card" lang="tr">
+      <span class="section-tag">TÜRKÇE · HİZMET ŞARTLARI VE KULLANIM KOŞULLARI</span>
+      <h2>WitchBrew Hizmet Şartları</h2>
+
+      <p>
+        İşbu Hizmet Şartları (“Şartlar”), <strong>Mustafa Civan Bartan</strong> (yayıncı adı: <strong>Rixa</strong>) tarafından geliştirilen
+        <strong>WitchBrew</strong> (<code>com.rixa.witchbrew</code>) mobil oyununu indiren, kuran veya oynayan tüm kullanıcılar (“Oyuncu”) için
+        geçerlidir. Oyunu indirerek veya oynayarak bu Şartları ve
+        <a href="https://rixa18net-bot.github.io/">Gizlilik Politikası ve KVKK Aydınlatma Metni</a>’ni kabul etmiş sayılırsınız.
+      </p>
+
+      <h3>1. Kullanım Lisansı ve Yaş Sınırı</h3>
+      <ul>
+        <li>Geliştirici, size WitchBrew’u yalnızca kişisel ve ticari olmayan eğlence amacıyla oynamanız için sınırlı, devredilemez, münhasır olmayan ve geri alınabilir bir kullanım lisansı verir.</li>
+        <li>WitchBrew <strong>13 yaş ve üzeri</strong> genel kitleye yöneliktir. 18 yaşın altındaki kullanıcıların uygulama içi satın alma işlemlerini yasal velilerinin izniyle gerçekleştirmesi gerekir.</li>
+      </ul>
+
+      <h3>2. Sanal Para Birimleri, Oyun İçi Öğeler ve Satın Almalar</h3>
+      <ul>
+        <li>Oyun içerisinde kazanılan veya gerçek parayla satın alınan <strong>Zümrüt</strong>, <strong>Altın</strong>, iksirler, mobilyalar, yumurtalar, büyülü dostlar ve aksesuarlar yalnızca oyun içinde kullanılabilen dijital içeriklerdir.</li>
+        <li>Bu sanal öğelerin gerçek dünya para değeri yoktur; nakit paraya çevrilemez, başka bir hesaba veya üçüncü kişilere satılamaz ya da devredilemez.</li>
+        <li>Oyun içinde Zümrüt ile açılan gizemli yumurtalar rastgele nadirlikte ve görünümde büyülü dostlar içerir.</li>
+        <li>Tüm uygulama içi satın alımlar doğrudan <strong>Google Play Faturalandırma</strong> altyapısı üzerinden gerçekleştirilir. Faturalandırma, iptal ve iade talepleri Google Play’in yürürlükteki iade politikalarına ve zorunlu tüketici mevzuatına tabidir.</li>
+      </ul>
+
+      <h3>3. Ödüllü Reklamlar</h3>
+      <p>
+        Oyuncu kendi isteğiyle oyun içi ödül (Zümrüt) kazanmak amacıyla <strong>Google AdMob</strong> üzerinden sunulan ödüllü video reklamları
+        izleyebilir. Reklamların kullanılabilirliği internet bağlantısına ve üçüncü taraf reklam sağlayıcılarına bağlıdır; reklamların yarıda
+        kapatılması halinde ödül tanımlanmaz.
+      </p>
+
+      <h3>4. Oyun Kayıtları ve Bulut Yedekleme</h3>
+      <p>
+        Oyun ilerlemeniz varsayılan olarak cihazınızda yerel olarak saklanır. İsteğe bağlı Google Play Oyunlar bulut kaydı etkinleştirilmediği
+        takdirde cihaz değişikliği, oyunun silinmesi veya cihaz sıfırlanması nedeniyle oluşabilecek kayıt kayıplarından Geliştirici sorumlu değildir.
+      </p>
+
+      <h3>5. Yasaklı Kullanımlar</h3>
+      <ul>
+        <li>Oyunun kaynak kodunu tersine mühendislikle çözmek, hile/otomasyon yazılımı kullanmak, oyun içi ekonomiyi veya reklam sistemini manipüle etmek (sahte tıklama/bot kullanımı dahil),</li>
+        <li>Oyunun görsellerini, karakterlerini, metinlerini veya müziklerini izinsiz kopyalamak, dağıtmak veya ticari amaçla kullanmak yasaktır.</li>
+      </ul>
+
+      <h3>6. Fikri Mülkiyet Hakları</h3>
+      <p>
+        WitchBrew’a ait tüm yazılım kodları, 2D/3D grafikler, karakter tasarımları, hikâye metinleri, sesler ve marka unsurları
+        <strong>Mustafa Civan Bartan (Rixa)</strong> mülkiyetindedir veya yasal lisans kapsamında kullanılmaktadır.
+      </p>
+
+      <h3>7. Sorumluluğun Sınırlandırılması ve Güncellemeler</h3>
+      <p>
+        Oyun “olduğu gibi” (as is) sunulmaktadır. Geliştirici, oyun dengesini korumak veya iyileştirmek amacıyla oyun içi özellikleri, fiyatları
+        veya içerikleri güncelleme hakkını saklı tutar. Yürürlükteki tüketici koruma kanunlarının tanıdığı emredici haklarınız saklı kalmak
+        kaydıyla, üçüncü taraf servis kesintilerinden (internet, Google Play, AdMob) doğan dolaylı zararlardan Geliştirici sorumlu tutulamaz.
+      </p>
+
+      <h3>8. Uygulanacak Hukuk ve İletişim</h3>
+      <p>
+        İşbu Şartlar Türkiye Cumhuriyeti kanunlarına tabidir (ikamet ettiğiniz ülkedeki emredici tüketici koruma haklarınız saklıdır).
+        Her türlü soru, destek veya yasal bildirim için <a href="mailto:rixa18net@gmail.com"><strong>rixa18net@gmail.com</strong></a> adresinden
+        bizimle iletişime geçebilirsiniz.
+      </p>
+    </section>
+
+    <!-- ==================== ENGLISH SECTION ==================== -->
+    <section id="en" class="policy-card" lang="en">
+      <span class="section-tag">ENGLISH · TERMS OF SERVICE</span>
+      <h2>WitchBrew Terms of Service</h2>
+
+      <p>
+        These Terms of Service (“Terms”) govern your download, installation, and use of the <strong>WitchBrew</strong> mobile game
+        (<code>com.rixa.witchbrew</code>), developed and published by <strong>Mustafa Civan Bartan</strong> (developer name: <strong>Rixa</strong>).
+        By downloading or playing WitchBrew, you agree to these Terms and our
+        <a href="https://rixa18net-bot.github.io/#en">Privacy Policy</a>.
+      </p>
+
+      <h3>1. Limited License &amp; Age Eligibility</h3>
+      <ul>
+        <li>We grant you a personal, non-exclusive, non-transferable, revocable license to play WitchBrew strictly for personal, non-commercial entertainment.</li>
+        <li>WitchBrew is intended for audiences aged <strong>13 and older</strong>. Users under the age of majority in their country must have parental or legal guardian consent before making any in-app purchases.</li>
+      </ul>
+
+      <h3>2. Virtual Currency, Digital Items &amp; In-App Purchases</h3>
+      <ul>
+        <li>In-game currencies and digital items—including <strong>Emeralds</strong>, <strong>Coins</strong>, potions, workshop furniture, enchanted eggs, familiars, and accessories—are licensed digital items for use solely inside WitchBrew.</li>
+        <li>Virtual items have no real-world monetary value, cannot be redeemed for cash, and may not be sold, traded, or transferred outside the game.</li>
+        <li>Enchanted eggs acquired with Emeralds hatch magical familiars with randomized rarity and traits.</li>
+        <li>All in-app purchases are processed directly by <strong>Google Play Billing</strong>. Billing, cancellations, and refund requests are governed by Google Play’s refund policies and applicable mandatory consumer protection laws.</li>
+      </ul>
+
+      <h3>3. Rewarded Advertisements</h3>
+      <p>
+        You may voluntarily choose to watch rewarded video ads served via <strong>Google AdMob</strong> to earn in-game Emeralds. Ad availability
+        depends on network connectivity and third-party ad inventory; rewards are granted only when an ad is watched to completion.
+      </p>
+
+      <h3>4. Save Data &amp; Cloud Sync</h3>
+      <p>
+        Game progress is stored locally on your device by default. Unless you enable optional Google Play Games cloud saving, we are not responsible
+        for lost local progress caused by uninstalling the app, clearing device data, or switching devices.
+      </p>
+
+      <h3>5. Prohibited Conduct</h3>
+      <ul>
+        <li>Reverse engineering, decompiling, cheating, exploiting bugs, or using automated tools/bots to manipulate gameplay or generate invalid ad traffic,</li>
+        <li>Copying, redistributing, or commercially exploiting WitchBrew’s artwork, code, characters, text, or audio without prior written permission.</li>
+      </ul>
+
+      <h3>6. Intellectual Property</h3>
+      <p>
+        All game code, 2D/3D artwork, characters, storylines, audio, and trademarks in WitchBrew are owned by or licensed to
+        <strong>Mustafa Civan Bartan (Rixa)</strong>.
+      </p>
+
+      <h3>7. Disclaimer, Updates &amp; Limitation of Liability</h3>
+      <p>
+        WitchBrew is provided “as is” and “as available.” We may update game features, balance, virtual item pricing, or these Terms from time to time.
+        Subject to mandatory consumer rights under applicable law (including EEA/UK consumer protection laws), we are not liable for indirect or
+        incidental damages or interruptions caused by third-party services such as Google Play or AdMob.
+      </p>
+
+      <h3>8. Governing Law &amp; Contact</h3>
+      <p>
+        These Terms are governed by the laws of the Republic of Turkey, without prejudice to any mandatory consumer protection provisions of the
+        country in which you reside. For support or legal inquiries, contact <strong>Mustafa Civan Bartan</strong> at
+        <a href="mailto:rixa18net@gmail.com"><strong>rixa18net@gmail.com</strong></a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Mustafa Civan Bartan (Rixa) · WitchBrew ·
+      <a href="https://rixa18net-bot.github.io/">Gizlilik &amp; KVKK / Privacy Policy</a> ·
+      <a href="mailto:rixa18net@gmail.com">rixa18net@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(mode) {
+      var tr = document.getElementById('tr');
+      var en = document.getElementById('en');
+      var btns = document.querySelectorAll('.lang-btn[data-filter]');
+      tr.classList.toggle('hidden-lang', mode === 'en');
+      en.classList.toggle('hidden-lang', mode === 'tr');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.toggle('active', btns[i].getAttribute('data-filter') === mode);
+      }
+    }
+    (function () {
+      var h = (window.location.hash || '').toLowerCase();
+      if (h === '#tr') setLang('tr');
+      else if (h === '#en') setLang('en');
+    })();
+  </script>
+</body>
+</html>
