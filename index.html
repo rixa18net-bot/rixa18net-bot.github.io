@@ -194,6 +194,7 @@
       color: var(--gold-soft);
       text-decoration: underline;
       text-underline-offset: 3px;
+      overflow-wrap: anywhere;
     }
 
     a:hover {
@@ -262,7 +263,7 @@
       <div class="meta-bar">
         <span><strong>Veri Sorumlusu / Developer:</strong> Mustafa Civan Bartan (Rixa)</span>
         <span><strong>İletişim / Contact:</strong> <a href="mailto:rixa18net@gmail.com">rixa18net@gmail.com</a></span>
-        <span><strong>Son Güncelleme / Last Updated:</strong> 24 Aralık 2026 / Dec 24, 2026</span>
+        <span><strong>Son Güncelleme / Last Updated:</strong> 25 Aralık 2026 / Dec 25, 2026</span>
       </div>
     </header>
 
@@ -310,8 +311,10 @@
         </li>
         <li>
           <strong>Bulut Kayıt Verileri (Google Play Oyunlar):</strong> Oyuncunun Google Play Oyunlar (Google Play Games Services) ile giriş
-          yapması halinde; oyun içi ilerleme verileri (seviye, oyun günü, altın, zümrüt bakiyesi, envanter ve atölye düzeni) oyuncunun kendi
-          Google hesabına bağlı bulut alanında yedeklenir. Farklı cihazlardaki kayıtların birbirinin üzerine yazılmasını önlemek için
+          yapması halinde; oyun içi ilerleme verileri (seviye, oyun günü, altın, zümrüt bakiyesi, envanter, atölye düzeni, görevler,
+          büyülü dostlar ve onlara verdiğiniz adlar, oyun ayarları) oyuncunun kendi Google hesabına bağlı bulut alanında yedeklenir.
+          Giriş sırasında Google Play Oyunlar, oyuncu profilinizi (oyuncu kimliği, oyuncu adı ve profil resmi) kendi altyapısında işler; bu
+          profil bilgileri oyun kaydına yazılmaz ve Veri Sorumlusuna iletilmez. Farklı cihazlardaki kayıtların birbirinin üzerine yazılmasını önlemek için
           cihaz tekil kimliğinden tek yönlü şifreleme ile üretilen geri döndürülemez kısa bir özet değer (<code>SHA-256</code>) dosya adı ayrımı için kullanılır.
         </li>
         <li>
@@ -324,8 +327,10 @@
         <li>
           <strong>Cihaz İçi Yerel Hata Günlükleri:</strong> Olası çökmeleri tespit edebilmek adına işletim sistemi sürümü, cihaz modeli ve
           oyun içi teknik hata mesajları <strong>yalnızca telefonunuzun kendi yerel hafızasında</strong> (<code>hata_kaydi.txt</code>) saklanır;
-          hiçbir sunucuya otomatik olarak gönderilmez. Bu kayıt yalnızca siz Ayarlar menüsünden kopyalayıp destek e-postamıza kendi isteğinizle
-          gönderirseniz teknik destek amacıyla incelenir.
+          hiçbir sunucuya otomatik olarak gönderilmez. Bu kayıt bize yalnızca siz isterseniz ulaşır: <em>Ayarlar &gt; Sorun Bildir</em>
+          bölümünde “E-posta yaz” düğmesine bastığınızda telefonunuzun e-posta uygulaması açılır; oyun sürümü, işletim sistemi, cihaz modeli,
+          kısa oyun özeti (seviye, oyun günü, altın ve iksir sayısı) ile son hata kayıtları e-postanın altına eklenir. Siz göndermeden hiçbir
+          bilgi iletilmez; göndermeden önce bu bilgileri görebilir ve silebilirsiniz. Gönderdiğiniz e-posta yalnızca teknik destek amacıyla incelenir.
         </li>
       </ul>
 
@@ -366,9 +371,10 @@
       <h3>6. Verilerin Saklanması, Silinmesi ve Kullanıcı Kontrolleri</h3>
       <ul>
         <li>
-          <strong>Yerel Oyun ve Hata Verilerini Silme:</strong> Oyun içi <em>Ayarlar &gt; Verileri Sıfırla</em> ve <em>Ayarlar &gt; Hata Kaydı &gt; Temizle</em>
-          seçeneklerini kullanabilir, Android cihazınızın <em>Ayarlar &gt; Uygulamalar &gt; WitchBrew &gt; Depolama &gt; Verileri Temizle</em>
-          menüsünden tüm yerel verileri silebilir veya oyunu cihazınızdan kaldırabilirsiniz.
+          <strong>Yerel Oyun ve Hata Verilerini Silme:</strong> Oyun içi <em>Ayarlar &gt; Verileri Sıfırla</em> seçeneği oyun ilerlemenizi siler;
+          satın alınanlar kaybolmasın diye zümrütler, büyülü dostlar ve aksesuarları yerinde kalır. Hata kayıtlarını
+          <em>Ayarlar &gt; Sorun Bildir &gt; Temizle</em> siler. Tüm yerel verileri silmek için Android cihazınızın
+          <em>Ayarlar &gt; Uygulamalar &gt; WitchBrew &gt; Depolama &gt; Verileri Temizle</em> menüsünü kullanabilir veya oyunu cihazınızdan kaldırabilirsiniz.
         </li>
         <li>
           <strong>Google Play Oyunlar Bulut Kaydını Silme:</strong> Cihazınızdaki <em>Google Play Oyunlar (Play Games) uygulaması &gt; Ayarlar &gt; Verilerinizi silin &gt; Play Oyunlar hesabını ve verilerini sil</em>
@@ -377,6 +383,10 @@
         <li>
           <strong>Reklam Kimliğini Sıfırlama / Silme:</strong> Android cihazınızda <em>Ayarlar &gt; Google &gt; Tüm hizmetler &gt; Reklamlar</em>
           (veya <em>Gizlilik &gt; Reklamlar</em>) menüsünden Reklam Kimliğinizi (Advertising ID) istediğiniz zaman sıfırlayabilir veya kalıcı olarak silebilirsiniz.
+        </li>
+        <li>
+          <strong>Reklam İznini Sıfırlama:</strong> Oyun içi <em>Ayarlar &gt; Gizlilik &gt; Reklam İznini Sıfırla</em> düğmesiyle kişiselleştirilmiş
+          reklamlar için verdiğiniz izni istediğiniz zaman sıfırlayabilirsiniz.
         </li>
         <li>
           <strong>Destek İletişimleri:</strong> <a href="mailto:rixa18net@gmail.com">rixa18net@gmail.com</a> adresine gönderilen e-postalar, talebin yanıtlanmasının ardından yasal saklama zorunlulukları hariç olmak üzere silinir veya talebiniz üzerine derhal imha edilir.
@@ -452,7 +462,9 @@
         </li>
         <li>
           <strong>Cloud Save Data (Google Play Games Services):</strong> If you sign in with Google Play Games, your gameplay progress
-          (level, in-game day, coins, emeralds, inventory, and workshop layout) is stored in your personal Google Play Games Saved Games cloud storage.
+          (level, in-game day, coins, emeralds, inventory, workshop layout, quests, pets and the names you give them, and game settings) is stored
+          in your personal Google Play Games Saved Games cloud storage. When you sign in, Google processes your Play Games player profile
+          (player ID, gamer name, and avatar) on its own systems; this profile information is not written to your save data or sent to us.
           To prevent save conflicts across multiple devices, a one-way irreversible cryptographic hash (first 12 characters of <code>SHA-256</code>)
           derived from the device identifier is used solely as a save-slot filename suffix.
         </li>
@@ -465,7 +477,10 @@
         <li>
           <strong>On-Device Error Logs:</strong> Technical error and crash logs (including OS version, device model, and script error messages) are
           written <strong>exclusively to your device’s local storage</strong> (<code>hata_kaydi.txt</code>) and are <strong>never</strong> automatically
-          transmitted over the internet. We only receive these logs if you manually copy them from the Settings screen and email them to us for support.
+          transmitted over the internet. They reach us only if you choose to send them: tapping “Write an E-mail” under
+          <em>Settings &gt; Report a Problem</em> opens your phone’s email app with the game version, operating system, device model, a short game
+          summary (level, in-game day, coins, and number of potions), and the latest log entries added below your message. Nothing is transmitted
+          until you send the email, and you can read and delete these details first. We use the email you send only to provide technical support.
         </li>
       </ul>
 
@@ -492,9 +507,10 @@
       <h3>5. Data Retention, Deletion &amp; Your Privacy Controls</h3>
       <ul>
         <li>
-          <strong>Deleting Local Game Data &amp; Logs:</strong> You can delete your local progress and error logs at any time inside the game
-          (<em>Settings &gt; Reset Data</em> and <em>Settings &gt; Error Log &gt; Clear</em>), via Android system settings
-          (<em>Settings &gt; Apps &gt; WitchBrew &gt; Storage &gt; Clear Data</em>), or by uninstalling the app.
+          <strong>Deleting Local Game Data &amp; Logs:</strong> Inside the game, <em>Settings &gt; Reset Data</em> deletes your progress; emeralds,
+          pets, and their accessories stay so that purchases are not lost. <em>Settings &gt; Report a Problem &gt; Clear</em> deletes the error logs.
+          To delete all local data, use Android system settings (<em>Settings &gt; Apps &gt; WitchBrew &gt; Storage &gt; Clear Data</em>)
+          or uninstall the app.
         </li>
         <li>
           <strong>Deleting Google Play Games Cloud Saves:</strong> You can permanently delete your WitchBrew cloud save at any time by opening the
@@ -503,6 +519,10 @@
         <li>
           <strong>Resetting or Deleting Your Advertising ID:</strong> On Android, go to <em>Settings &gt; Google &gt; All services &gt; Ads</em>
           (or <em>Privacy &gt; Ads</em>) to reset or delete your device’s Advertising ID and opt out of ad personalization at any time.
+        </li>
+        <li>
+          <strong>Resetting Your Ad Consent:</strong> Inside the game, tap <em>Settings &gt; Privacy &gt; Reset Ad Consent</em> to reset the consent
+          you gave for personalized ads at any time.
         </li>
         <li>
           <strong>Support Emails:</strong> If you email us at <a href="mailto:rixa18net@gmail.com">rixa18net@gmail.com</a>, your email is retained only as long as needed to resolve your inquiry (unless statutory retention applies) and will be deleted promptly upon request.
